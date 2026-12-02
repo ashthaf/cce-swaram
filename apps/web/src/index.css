@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 33% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --primary: 224 64% 33%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 214 32% 93%;
+    --secondary-foreground: 222 47% 15%;
+    --muted: 214 28% 94%;
+    --muted-foreground: 215 18% 42%;
+    --accent: 24 85% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 74% 48%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214 24% 87%;
+    --input: 214 24% 87%;
+    --ring: 224 64% 38%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 222 40% 8%;
+    --foreground: 210 35% 96%;
+    --card: 222 36% 12%;
+    --card-foreground: 210 35% 96%;
+    --primary: 221 83% 62%;
+    --primary-foreground: 222 47% 8%;
+    --secondary: 220 28% 18%;
+    --secondary-foreground: 210 35% 92%;
+    --muted: 220 28% 16%;
+    --muted-foreground: 215 20% 68%;
+    --accent: 26 90% 56%;
+    --accent-foreground: 222 47% 8%;
+    --destructive: 0 72% 54%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 24% 22%;
+    --input: 220 24% 22%;
+    --ring: 221 83% 62%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+}

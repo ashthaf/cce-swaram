@@ -1,0 +1,32 @@
+{
+  "name": "cce-swaram",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Swaram (CCE Swaram) — Smart campus voice platform for Christ College of Engineering",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=apps/web",
+    "lint": "npm run lint --workspace=apps/web",
+    "typecheck": "npm run typecheck --workspace=apps/web",
+    "test": "npm run test --workspace=apps/web",
+    "test:e2e": "npm run test:e2e --workspace=apps/web",
+    "format": "prettier --write \"apps/web/src/**/*.{ts,tsx,css}\" \"supabase/**/*.sql\"",
+    "format:check": "prettier --check \"apps/web/src/**/*.{ts,tsx,css}\"",
+    "supabase:start": "npx supabase start",
+    "supabase:stop": "npx supabase stop",
+    "supabase:reset": "npx supabase db reset",
+    "supabase:test": "npx supabase test db",
+    "gen:types": "npx supabase gen types typescript --local > apps/web/src/types/database.ts"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "supabase": "^2.20.12"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
